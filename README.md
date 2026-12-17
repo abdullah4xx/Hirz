@@ -41,3 +41,7 @@ You add files to Hirz and they stay **only inside the app, encrypted**. They do 
 ```
 
 The `build.yml` workflow in `.github/workflows/` builds both APKs on GitHub Actions.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
