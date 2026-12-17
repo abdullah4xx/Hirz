@@ -44,8 +44,8 @@
 
 ملف `build.yml` في `.github/workflows/` يبني النسختين على GitHub Actions.
 
-</div>
-
 ## الترخيص
 
 هذا المشروع تحت [رخصة MIT](LICENSE).
+
+</div>
